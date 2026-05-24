@@ -1,0 +1,24 @@
+<resources>
+        <string name="app_name">ЛР 19: Работа со списками</string>
+        <string name="btn_back">Назад в меню</string>
+
+        <string name="btn_upr1">Упр. 1: Выбор элемента списка</string>
+        <string name="btn_upr2">Упр. 2: Загрузка нескольких источников данных в список</string>
+        <string name="btn_upr3">Упр. 3: Списки с единичным и множественным выбором</string>
+
+        <string-array name="contacts">
+            <item>Иван Петров</item><item>Мария Сидорова</item>
+            <item>Алексей Иванов</item><item>Елена Кузнецова</item>
+        </string-array>
+
+        <string-array name="details">
+            <item>Назад к контактам</item><item>Телефон: +7 (999) 111-22-33</item>
+            <item>Email: ivan@example.com</item><item>Должность: Разработчик</item>
+        </string-array>
+
+        <string-array name="upr3_contacts">
+            <item>Елена Фёдорова</item><item>Александр Мельников</item>
+            <item>Вячеслав Полев</item><item>Ольга Новосёлова</item>
+            <item>Юрий Петурин</item><item>Евгений Лебедев</item>
+        </string-array>
+</resources>
